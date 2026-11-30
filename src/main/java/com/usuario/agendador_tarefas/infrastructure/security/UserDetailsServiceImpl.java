@@ -1,9 +1,6 @@
 package com.usuario.agendador_tarefas.infrastructure.security;
 
 
-
-import com.javanauta.usuario.infrastructure.entity.Usuario;
-import com.javanauta.usuario.infrastructure.repository.UsuarioRepository;
 import com.usuario.agendador_tarefas.business.dto.UsuarioDTO;
 import com.usuario.agendador_tarefas.infrastructure.security.client.UsuarioClient;
 import org.springframework.beans.factory.annotation.Autowired;
